@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>收纳 | 懿水</title>
+    <meta name="description" content="懿水的收纳页，收着一些经历回看、写下的字和留下的纸页。">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="collection">
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="返回首页">
+          <span class="brand-mark">懿</span>
+          <span>懿水</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="collection.html">收纳</a>
+          <a href="about.html">关于</a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="output-hero">
+        <div class="container output-hero-layout">
+          <div>
+            <span class="eyebrow">收纳</span>
+            <h1>一些散着的东西，先收在这里。</h1>
+            <p class="lead">做过的一些事，写下的一些句子，还有暂时说不完整的想法。</p>
+            <div class="hero-actions">
+              <a class="button" href="#projects">翻翻经历</a>
+              <a class="button secondary" href="#documents">看留下的纸页</a>
+            </div>
+          </div>
+
+          <aside class="note-panel reveal">
+            <div class="hero-panel-header">
+              <span>随手收着</span>
+              <span>慢慢翻看</span>
+            </div>
+            <div class="simple-list">
+              <p><strong>经历回看：</strong>一些做事时留下的现场和痕迹。</p>
+              <p><strong>写下的字：</strong>阶段里的观察、疑问和一点判断。</p>
+              <p><strong>用过的办法：</strong>当时试过、顺手记下来的路数。</p>
+              <p><strong>留下的纸页：</strong>规则、流程、说明和复盘的痕迹。</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section band" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">经历回看</span>
+            <h2>做事留下的痕迹。</h2>
+            <p class="lead">只记当时在处理什么，后来又留下了什么。</p>
+          </div>
+          <div class="grid two" data-render="collection-projects"></div>
+        </div>
+      </section>
+
+      <section class="section" id="articles">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">写下的字</span>
+            <h2>留一点当时的气息。</h2>
+            <p class="lead">有些像文章，有些只是一个问题或念头，先让它们有个地方。</p>
+          </div>
+          <div class="grid three" data-render="collection-article"></div>
+        </div>
+      </section>
+
+      <section class="section band" id="workflows">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">用过的办法</span>
+            <h2>当时这样做过。</h2>
+            <p class="lead">有些办法谈不上成熟，只是当时确实帮我把事情往前推了一点。</p>
+          </div>
+          <div class="grid three" data-render="collection-workflow"></div>
+        </div>
+      </section>
+
+      <section class="section" id="documents">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">留下的纸页</span>
+            <h2>把来路写清楚一点。</h2>
+            <p class="lead">规则、流程、说明和复盘，不一定好看，但有用。</p>
+          </div>
+          <div class="grid three" data-render="collection-document"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <span>© <span data-year></span> 懿水</span>
+        <span>Collection</span>
+      </div>
+    </footer>
+
+    <script src="data/site-data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
