@@ -34,7 +34,8 @@ window.SITE = {
       type: "经历回看",
       summary: "围绕官网咨询场景，整理过知识库、测试问题、评测口径和一些后续维护记录。现在回头看，它更像是一段从零把事情理顺的经历。",
       status: "慢慢整理",
-      link: ""
+      action: "看总览",
+      link: "https://gcnvei5du6ce.feishu.cn/wiki/RuEJwQuGpiFSkwkvoOpcnkaKn6b"
     },
     {
       id: "chunhui-geo",
@@ -42,15 +43,26 @@ window.SITE = {
       type: "经历回看",
       summary: "那段时间一直在看生成式问答平台里的内容呈现，也试着把资料、写作、审核和监控放进一个比较稳定的日常节奏里。",
       status: "慢慢整理",
-      link: ""
+      action: "看总览",
+      link: "https://gcnvei5du6ce.feishu.cn/wiki/Yca3w48pwis4xVkxTAicV6IInlo"
     },
     {
       id: "xinghuo",
       name: "教育模型",
       type: "经历回看",
-      summary: "在教育场景里接触过数据审核、模型回答评测和错误分类，也顺手整理了一些数据处理流程。很多细节现在看起来，都是理解 AI 应用怎么落地的入口。",
+      summary: "在教育场景里做过数据审核、模型回答评测和错误分类，也顺手留下一些流程与回看的口径。",
       status: "先放着",
-      link: ""
+      action: "看回顾",
+      link: "https://gcnvei5du6ce.feishu.cn/wiki/EKCCw8ip8imXT9kBQL8cSEkan8c"
+    },
+    {
+      id: "xinjing-mvp",
+      name: "在做的项目 MVP",
+      type: "正在做",
+      summary: "一个还在搭建和调整的小项目入口，先把能看到的版本放在这里，方便之后继续回看和修改。",
+      status: "正在试",
+      action: "打开项目",
+      link: "https://xinjing-6-14.vercel.app/"
     }
   ],
   outputCategories: [
@@ -66,16 +78,8 @@ window.SITE = {
       value: "试着梳理内容怎样在生成式搜索里被看见、被引用、被信任。",
       tags: ["GEO", "内容运营", "AI 搜索"],
       status: "草稿放着",
-      href: ""
-    },
-    {
-      title: "看大模型行业时记下的一些事",
-      category: "article",
-      project: "行业观察",
-      value: "把大模型行业里资本、产品和商业化方向的一些观察先记下来。",
-      tags: ["AI 行业", "研究"],
-      status: "先放着",
-      href: ""
+      action: "看文章",
+      href: "https://mp.weixin.qq.com/s/HImpJa5G5fPZf8zhIxptZA"
     },
     {
       title: "一次 Dify 流程整理",
@@ -84,70 +88,68 @@ window.SITE = {
       value: "当时为了把内容生产这件事做得更稳，留下的一套处理顺序和检查习惯。",
       tags: ["Dify", "内容生产", "审核"],
       status: "慢慢整理",
-      href: ""
+      action: "看流程",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/JTJPwE35Ri3BXmkf2IocVVWpnod"
     },
     {
-      title: "整理数据时用过的一段流程",
-      category: "workflow",
-      project: "教育模型",
-      value: "处理数据时留下的一段流程，后来发现它也能帮我看清一件事从粗到细的过程。",
-      tags: ["SFT", "预标注", "质检"],
-      status: "慢慢整理",
-      href: ""
+      title: "看看别人怎么说",
+      category: "document",
+      project: "GEO",
+      value: "从别人的表达里捡起几颗石子，也许哪天，就成了自己路上的一小段。",
+      tags: ["竞品分析", "GEO"],
+      status: "先放着",
+      action: "看规则",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/QDyzwFugeiVIjokKoDtckk9fnBe"
     },
     {
-      title: "RAG 资料怎么整理",
+      title: "给资料找个位置",
       category: "document",
       project: "AI 客服",
-      value: "记录知识条目怎么清洗、拆分、标优先级，以及怎么入库留版本。",
+      value: "把零散的知识条目理一理，清掉杂枝，分好轻重，再慢慢放进库里。",
       tags: ["RAG", "知识库", "数据清洗"],
       status: "先放着",
-      href: ""
+      action: "看资料",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/SSUdwebf7iP0RPkP9oucEavpnbg"
     },
     {
-      title: "AI 客服回答怎么检查",
+      title: "听它慢慢说",
       category: "document",
       project: "AI 客服",
-      value: "把准确性、召回相关性、完整性、拒答和安全性这些判断口径写下来。",
+      value: "坐一会儿，看看哪里顺，哪里偏，哪里还差一点意思。",
       tags: ["评测", "上线准入"],
       status: "先放着",
-      href: ""
+      action: "看评测",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/VW0tw3hUiiRmockfGCPc6BAzne2"
     },
     {
-      title: "遇到坏例子时怎么处理",
+      title: "把坏例子先留下",
       category: "document",
       project: "AI 客服",
-      value: "遇到坏例子时，按发现、归因、修复、复测和记录慢慢往回找。",
+      value: "出错的地方不急着删，先标出来，顺着痕迹往回找，看看问题从哪里开始。",
       tags: ["Bad Case", "归因", "复测"],
       status: "先放着",
-      href: ""
+      action: "看流程",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/FvPxwBJqZiVefjkPvuNcHQEwnRg"
     },
     {
-      title: "SFT 标注时留的口径",
+      title: "给回答留条小路",
       category: "document",
       project: "教育模型",
-      value: "问题质量、答案质量、审核口径和一票否决项，都先写清楚。",
+      value: "让问题有地方被接住，也让答案有方向往下走。",
       tags: ["SFT", "标注规则"],
       status: "慢慢整理",
-      href: ""
+      action: "看规则",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/XM8ewkFKiiL5EIkuSu9c1KE7nIr"
     },
     {
-      title: "看模型回答时用过的口径",
+      title: "看回答时的小纸条",
       category: "document",
       project: "教育模型",
-      value: "给模型回答留一套评测维度、错误分类和双盲流程，方便回看。",
+      value: "哪些说清了，哪些答偏了，哪些还要再看一眼，都先记在这里，方便回头翻。",
       tags: ["模型评测", "错误分类"],
       status: "慢慢整理",
-      href: ""
-    },
-    {
-      title: "AI 客服那次流程记录",
-      category: "document",
-      project: "AI 客服",
-      value: "项目目标、模块拆解、RAG 管道、评测和维护交接，都在这里留一份。",
-      tags: ["项目流程", "交付"],
-      status: "先放着",
-      href: ""
+      action: "看评测",
+      href: "https://gcnvei5du6ce.feishu.cn/wiki/HXtTwSfswiTfzAk8Qsic8fFRnCc"
     }
   ]
 };

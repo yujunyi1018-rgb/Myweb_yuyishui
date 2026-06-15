@@ -665,7 +665,7 @@ body[data-page="collection"] .hero-panel-header {
 .grid {
   display: grid;
   gap: 18px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .grid.two {
@@ -696,8 +696,8 @@ body[data-page="collection"] .hero-panel-header {
 .output-card,
 .project-card {
   padding: 22px 24px;
-  align-self: start;
-  height: auto;
+  align-self: stretch;
+  height: 100%;
 }
 
 .capability-card p,
@@ -837,7 +837,13 @@ body[data-page="collection"] .hero-panel-header {
 .output-card {
   display: flex;
   flex-direction: column;
-  min-height: 0;
+  min-height: 214px;
+}
+
+.capability-card,
+.project-card {
+  display: flex;
+  flex-direction: column;
 }
 
 .output-card .text-link {
@@ -847,6 +853,17 @@ body[data-page="collection"] .hero-panel-header {
 
 .project-card .text-link {
   margin-top: 18px;
+}
+
+.capability-card p,
+.output-card p,
+.project-card p {
+  margin-bottom: 0;
+}
+
+.card-open {
+  margin-top: auto;
+  padding-top: 18px;
 }
 
 .interactive-card {
@@ -1376,6 +1393,10 @@ body[data-page="about"] .contact-box .button.secondary:hover {
   .output-card,
   .project-card {
     padding: 20px;
+  }
+
+  .output-card {
+    min-height: auto;
   }
 
   .hero-actions,

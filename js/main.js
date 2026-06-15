@@ -15,12 +15,19 @@
     return escapeHtml(value || "暂存");
   }
 
+  function linkAttrs(url) {
+    if (!url) return "";
+    const safeUrl = escapeHtml(url);
+    const external = /^https?:\/\//i.test(url);
+    return ` href="${safeUrl}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}`;
+  }
+
   function outputCard(item) {
     const isLinked = Boolean(item.href);
     const tag = isLinked ? "a" : "article";
-    const href = isLinked ? ` href="${escapeHtml(item.href)}"` : "";
+    const href = isLinked ? linkAttrs(item.href) : "";
     const action = isLinked
-      ? ""
+      ? `<span class="text-link card-open">${escapeHtml(item.action || "打开")}</span>`
       : `<span class="text-link pending">${statusLabel(item.status)}</span>`;
 
     return `
@@ -35,9 +42,9 @@
   function projectCard(project) {
     const isLinked = Boolean(project.link);
     const tag = isLinked ? "a" : "article";
-    const href = isLinked ? ` href="${escapeHtml(project.link)}"` : "";
+    const href = isLinked ? linkAttrs(project.link) : "";
     const action = isLinked
-      ? ""
+      ? `<span class="text-link card-open">${escapeHtml(project.action || "打开")}</span>`
       : `<span class="text-link pending">${statusLabel(project.status)}</span>`;
 
     return `
